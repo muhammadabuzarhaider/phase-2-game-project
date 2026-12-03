@@ -1,0 +1,22 @@
+VICE: PROJECT DOOM - PHASE 1 + PHASE 2
+
+Requirements (only once):
+	sudo apt-get install g++
+	sudo apt-get install libsfml-dev        (SFML 2.6 - it will not compile with SFML 3)
+
+Compile (in this folder):
+	1) g++ -c vice_project_doom.cpp
+	2) g++ vice_project_doom.o -o vice-project-doom -lsfml-graphics -lsfml-audio -lsfml-window -lsfml-system
+
+Run (from this folder, the one that contains Data/ and Assets/):
+	3) ./vice-project-doom
+
+Files the game makes next to itself:
+	save_slot1.txt, save_slot2.txt, save_slot3.txt   - the three save slots
+	save_autosave.txt                                  - "CONTINUE LAST GAME"
+	leaderboard.txt                                    - the top 7 scores
+
+Cheat codes (press C in the game, type the code, press ENTER):
+	GOD   invincible             AMMO  unlimited ammo
+	FLY   no gravity (W/S fly)   HELP  a Phase 1 enemy fights for you
+	Typing a code again switches it off.
